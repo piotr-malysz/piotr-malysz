@@ -1,6 +1,6 @@
 # Piotr Małysz
 
-I test ideas for managing a **commodity** portfolio: trend following, hedging and risk limits. Each project below answers one question. The first 14 are about **commodities**, with the most useful at the top; the last three are about power prices, currencies and credit.
+I test ideas for managing a **commodity** portfolio: trend following, hedging and risk limits. Each project below answers one question. The first 14 are about **commodities**, with the most useful at the top. The last three are about power prices, currencies and credit.
 
 | Question | Short answer | Project |
 |---|---|---|
