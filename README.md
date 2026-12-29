@@ -20,7 +20,7 @@ I test ideas for managing a **commodity** portfolio: trend following, hedging an
 | Do wars make **tungsten and antimony** more expensive? | Hardly: after war shocks their prices rose little more than those of copper and zinc. The largest moves came with China's export controls. | [military-metals-geopolitics](https://github.com/piotr-malysz/military-metals-geopolitics) |
 | Does a home battery pay at Poland's quarter-hour power prices? | Not at 2026 prices: a 10 kWh battery saves a typical household 836 PLN a year but loses 1,251 PLN of its value to wear. | [rce-home-battery](https://github.com/piotr-malysz/rce-home-battery) |
 | Do currency pegs wear out before they break? | No. Past swings of the exchange rate do not help to predict a break. The current state of the peg does: reserve losses, volatility and overvaluation. | [fx-peg-breaks](https://github.com/piotr-malysz/fx-peg-breaks) |
-| Does default risk jump once a company passes some level of debt? | No, but it rises ever faster: 0.9% of companies failed within a year at a debt share of 50-60%, and 10.3% above 90%. | [nonlinear-credit-risk](https://github.com/piotr-malysz/nonlinear-credit-risk) |
+| Does default risk jump once a company passes some level of debt? | No, but it rises ever faster: at a debt share of 50-60%, 0.9% of annual reports were the company's last before bankruptcy, and above 90%, 10.3%. | [nonlinear-credit-risk](https://github.com/piotr-malysz/nonlinear-credit-risk) |
 
 I build these projects with the help of Claude, an AI model. The data are public and the code is under the MIT licence.
 Nothing here is investment advice.
